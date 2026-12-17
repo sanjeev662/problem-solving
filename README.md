@@ -396,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/sanjeev662/problem-solving/tree/master/1683-invalid-tweets) |
 | [1827-invalid-tweets](https://github.com/sanjeev662/problem-solving/tree/master/1827-invalid-tweets) |
 | [1934-confirmation-rate](https://github.com/sanjeev662/problem-solving/tree/master/1934-confirmation-rate) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sanjeev662/problem-solving/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Recursion
 |  |
 | ------- |
