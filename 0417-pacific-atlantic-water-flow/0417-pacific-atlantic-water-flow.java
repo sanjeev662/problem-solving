@@ -1,54 +1,71 @@
 class Solution {
-    private int row, col;
-    private int[][] heights;
-    private final int[][] dirs = {{1,0},{-1,0},{0,1},{0,-1}};
+    int[][] directions = {
+        {-1, 0},
+        {1, 0},
+        {0, -1},
+        {0, 1}
+    };
 
     public List<List<Integer>> pacificAtlantic(int[][] heights) {
-        this.heights=heights;
-        List<List<Integer>> ans=new ArrayList<>();
 
-        row=heights.length;
-        col=heights[0].length;
+        int m = heights.length;
+        int n = heights[0].length;
 
-        if(row==0) return ans;
+        boolean[][] pacific = new boolean[m][n];
+        boolean[][] atlantic = new boolean[m][n];
 
-        boolean[][] pac=new boolean[row][col];
-        boolean[][] atla=new boolean[row][col];
-
-        for(int i=0;i<row;i++){
-            dfs(0,i,pac);
-            dfs(col-1,i,atla);
-        }
-        for(int j=0;j<col;j++){
-            dfs(j,0,pac);
-            dfs(j,row-1,atla);
+        // Pacific: top row and left column
+        for (int i = 0; i < m; i++) {
+            dfs(i, 0, heights, pacific);
         }
 
-        for(int i=0;i<row;i++){
-            for(int j=0;j<col;j++){
-                if(pac[i][j] && atla[i][j])
-                {
-                    ans.add(Arrays.asList(i,j));
+        for (int j = 0; j < n; j++) {
+            dfs(0, j, heights, pacific);
+        }
+
+        // Atlantic: bottom row and right column
+        for (int i = 0; i < m; i++) {
+            dfs(i, n - 1, heights, atlantic);
+        }
+
+        for (int j = 0; j < n; j++) {
+            dfs(m - 1, j, heights, atlantic);
+        }
+
+        List<List<Integer>> result = new ArrayList<>();
+
+        // Common cells
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+
+                if (pacific[i][j] && atlantic[i][j]) {
+                    result.add(Arrays.asList(i, j));
                 }
             }
         }
 
-        return ans;
+        return result;
     }
 
-    public void dfs(int c,int r,boolean[][] visited){
-        if(visited[r][c]) return;
-        visited[r][c]=true;
+    private void dfs(int r, int c, int[][] heights,
+                     boolean[][] visited) {
 
-        for(int[] dir : dirs){
-            int nr=r+dir[0];
-            int nc=c+dir[1];
+        if (visited[r][c]) return;
 
-            if(nr<0 || nc<0 || nr>=row || nc>=col) continue;
-            else if(!visited[nr][nc] && heights[nr][nc]>=heights[r][c]){
-                dfs(nc,nr,visited);
+        visited[r][c] = true;
+
+        for (int[] dir : directions) {
+
+            int nr = r + dir[0];
+            int nc = c + dir[1];
+
+            if (nr >= 0 && nr < heights.length &&
+                nc >= 0 && nc < heights[0].length &&
+                !visited[nr][nc] &&
+                heights[nr][nc] >= heights[r][c]) {
+
+                dfs(nr, nc, heights, visited);
             }
         }
-
     }
 }
