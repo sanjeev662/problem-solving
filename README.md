@@ -541,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/sanjeev662/problem-solving/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/sanjeev662/problem-solving/tree/master/0257-binary-tree-paths) |
 | [0784-letter-case-permutation](https://github.com/sanjeev662/problem-solving/tree/master/0784-letter-case-permutation) |
+| [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -628,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sanjeev662/problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/sanjeev662/problem-solving/tree/master/0695-max-area-of-island) |
+| [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1450-delete-leaves-with-a-given-value](https://github.com/sanjeev662/problem-solving/tree/master/1450-delete-leaves-with-a-given-value) |
 ## Binary Tree
@@ -695,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/sanjeev662/problem-solving/tree/master/0695-max-area-of-island) |
 | [0752-open-the-lock](https://github.com/sanjeev662/problem-solving/tree/master/0752-open-the-lock) |
+| [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 | [0994-rotting-oranges](https://github.com/sanjeev662/problem-solving/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Binary Search Tree
@@ -775,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sanjeev662/problem-solving/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 | [0997-find-the-town-judge](https://github.com/sanjeev662/problem-solving/tree/master/0997-find-the-town-judge) |
 ## Union-Find
 |  |
@@ -790,4 +794,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sanjeev662/problem-solving/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 <!---LeetCode Topics End-->
