@@ -466,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/sanjeev662/problem-solving/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sanjeev662/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0658-find-k-closest-elements](https://github.com/sanjeev662/problem-solving/tree/master/0658-find-k-closest-elements) |
+| [0743-network-delay-time](https://github.com/sanjeev662/problem-solving/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/sanjeev662/problem-solving/tree/master/0767-reorganize-string) |
 | [0948-sort-an-array](https://github.com/sanjeev662/problem-solving/tree/master/0948-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sanjeev662/problem-solving/tree/master/0973-k-closest-points-to-origin) |
@@ -635,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/sanjeev662/problem-solving/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/sanjeev662/problem-solving/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/sanjeev662/problem-solving/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1450-delete-leaves-with-a-given-value](https://github.com/sanjeev662/problem-solving/tree/master/1450-delete-leaves-with-a-given-value) |
@@ -706,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sanjeev662/problem-solving/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/sanjeev662/problem-solving/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/sanjeev662/problem-solving/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/sanjeev662/problem-solving/tree/master/0743-network-delay-time) |
 | [0752-open-the-lock](https://github.com/sanjeev662/problem-solving/tree/master/0752-open-the-lock) |
 | [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 | [0994-rotting-oranges](https://github.com/sanjeev662/problem-solving/tree/master/0994-rotting-oranges) |
@@ -792,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/sanjeev662/problem-solving/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sanjeev662/problem-solving/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/sanjeev662/problem-solving/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/sanjeev662/problem-solving/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/sanjeev662/problem-solving/tree/master/0797-all-paths-from-source-to-target) |
 | [0997-find-the-town-judge](https://github.com/sanjeev662/problem-solving/tree/master/0997-find-the-town-judge) |
 | [1462-course-schedule-iv](https://github.com/sanjeev662/problem-solving/tree/master/1462-course-schedule-iv) |
@@ -817,5 +821,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/sanjeev662/problem-solving/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/sanjeev662/problem-solving/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/sanjeev662/problem-solving/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
