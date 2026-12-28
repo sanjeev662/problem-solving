@@ -7,10 +7,10 @@ class Solution {
     public List<String> findItinerary(List<List<String>> tickets) {
 
         // Build adjacency list
-        for (List<String> ticket : tickets) {
+        for (int i = 0; i < tickets.size(); i++) {
 
-            String from = ticket.get(0);
-            String to = ticket.get(1);
+            String from = tickets.get(i).get(0);
+            String to = tickets.get(i).get(1);
 
             adj.putIfAbsent(from, new PriorityQueue<>());
 
